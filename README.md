@@ -14,7 +14,7 @@ Normalized Differential Built-up Index (-1 to 1)- Landsat 9 data (satellite data
 Elevation (m)- Maryland LiDAR Survey
 ## Maps
 The maps provided are the overall stations map and the classified stations map.\
-The stations were classified by land characteristics. There are three categories: extreme urban, urban, and rural. Urbanism is defined by impervious surface area and normalized differential built-up index.\ 
+The stations were classified by land characteristics. There are three categories: extreme urban, urban, and rural. Urbanism is defined by impervious surface area and normalized differential built-up index.\
 Ruralism is defined by tree canopy cover, vegetation, and normalized differential vegetation index.
 ## Graphs
 Seasonal Classified Stations- This folder holds the seasonal choropleths for each of the metrics. These represent spatially how the UHI effect varies across station classifications and seasons. The seasons of focus are summer and winter.\
