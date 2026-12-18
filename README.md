@@ -3,7 +3,7 @@ This project examines seasonal variations in the urban heat island effect (and a
 ## Datasets
 The meteorological data comes from the Baltimore Social Environmental Collaborative, the meteorological data I utilized includes:\
 Dew Point Temperature (°C), Heat Index (°C), Humidity (%), Solar Radiation (W*m-2), Air Temperature (°C), and Wind Speed (m/s).\
-Raw Hourly and Daily Data provides the meteorological data for the years 2023-2025\
+Raw Hourly and Daily Data provides the meteorological data for the years 2023-2025.\
 Station Hourly and Daily Data is the raw data reorganized, so that there is a CSV per station (instead of per metric) and the metrics are the columns of each CSV.\
 The 100m buffer data provides the land characteristics for the stations:\
 Impervious surface area (%)- Chesapeake Bay Program Land Use/Land Cover Dataset\
